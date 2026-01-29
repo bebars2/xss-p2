@@ -1,0 +1,1 @@
+(function(){const t=document.querySelector('meta[name="csrf-token"]')?.content; fetch('/api/v1/sketches/1/',{method:'POST',headers:{'Content-Type':'application/json','X-CSRFToken':t},body:JSON.stringify({name:'rrrrrrr',description:''})}).then(r=>alert('Done: '+r.status));})();
